@@ -9,8 +9,8 @@
 
 body{
     font-family: Arial, sans-serif;
-    background-color:#f4f4f4;
-    color:#333;
+    background-color:rgb(221, 214, 214);
+    color:black;
     line-height:1.6;
 }
 
@@ -52,7 +52,7 @@ main{
 
 
 section{
-    background:white;
+    background: white;
     padding:20px;
     margin-bottom:20px;
     border-radius:10px;
@@ -66,6 +66,13 @@ section h2{
 
 .skills-list{
     margin-left:20px;
+}
+
+.tasks{
+    display:flex;
+    flex-direction:column;
+    gap: 10px;
+    justify-content: center;
 }
 
 
@@ -130,4 +137,43 @@ main{
     width:95%;
 }
 
+}
+
+body.dark{
+  background-color: black;
+  color: white;
+}
+
+body.dark section{
+    background-color: rgb(34, 33, 33);
+    color: white;
+}
+
+body.dark header{
+    background-color: rgb(34, 33, 33);
+    color: white;
+}
+
+body.dark button{
+    background-color: rgb(64, 61, 61);
+    color: white;
+}
+
+body.dark footer{
+    background-color: rgb(34, 33, 33);
+    color: white;
+}
+
+#themeBtn{
+    margin:15px
+}
+
+body.dark input{
+    background-color: rgb(34, 33, 33);
+    color: white;
+}
+
+body.dark textarea{
+  background-color: rgb(34, 33, 33);
+    color: white;   
 }
